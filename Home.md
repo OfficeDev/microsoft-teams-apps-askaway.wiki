@@ -4,7 +4,8 @@ As organizations rely more on Teams to collaborate and do work, there is a need 
 
 The Ask Away app helps Q & A hosts easily gather questions for a Q & A event from within a Teams channel or chat. Team members can submit questions and upvote others shared by colleagues, resulting in a list of top-of-mind questions to give to the Q & A host. Because the bot runs in Teams, organizations can use it to conduct real-time sessions.
 
-Key features:
+**Key features:**
+
 With the Ask Away app in Microsoft Teams, attendees can:
 * Submit questions.
 * Upvote questions shared by colleagues.
@@ -25,8 +26,8 @@ The app workflow is described below:
 1. Everyone can view the top questions and general session updates on the main card.
 1. Hosts will end the Q & A session once the event is complete.
 
-Here is an example screenshot of the card posted:
+Here is an example screenshot of the main card:
 ![Ask Away main card](images/ui_screenshot1.png)
 
-Screenshot of the popup box to vote on questions:
+Screenshot of the leaderboard pop up box to vote on questions:
 ![Ask Away upvote dialog box](images/ui_screenshot2.png)
