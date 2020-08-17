@@ -27,7 +27,7 @@ Register an Azure AD application in your tenant’s directory for the bot.
     * Also record the Directory (tenant) ID value. You will also use this to register this application with your bot.
     * Verify that the "Supported account types" is set to Multiple organizations.
 
-    ![Deployment screenshot 2](https://github.com/OfficeDev/microsoft-teams-apps-askaway/wiki/images\deployment_screenshot2.png)
+    ![Deployment screenshot 2](https://github.com/OfficeDev/microsoft-teams-apps-askaway/wiki/images/deployment_screenshot2.png)
 
 1. In the navigation pane, click Certificates & secrets to create a secret for your application.
 1. Under Client secrets, click New client secret.
