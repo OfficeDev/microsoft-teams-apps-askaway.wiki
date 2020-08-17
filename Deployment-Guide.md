@@ -1,12 +1,12 @@
 ### Prerequisites
 To begin, you will need:
-1. An Azure subscription where you can create the following kinds of resources:
-  1. App Service
-  1. App Service Plan
-  1. Azure Cosmos DB account 
-  1. Bot Channels Registration
-  1. Application Insights
-1. A copy of the Ask Away app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-askaway)
+* An Azure subscription where you can create the following kinds of resources:
+    * App Service
+    * App Service Plan
+    * Azure Cosmos DB account 
+    * Bot Channels Registration
+    * Application Insights
+* A copy of the Ask Away app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-askaway)
 
 ### Step 1: Register Azure Active Directory application
 Register an Azure AD application in your tenant’s directory for the bot.
@@ -18,7 +18,8 @@ Register an Azure AD application in your tenant’s directory for the bot.
     * Name your application - if you are following the template for a default deployment, we recommend "Ask Away".
     * Select the Supported account type as Accounts in any organizational directory.
     * Leave the "Redirect URI" field blank for now.
-    * ![Deployment screenshot 1](images\deployment_screenshot1.png)
+
+    ![Deployment screenshot 1](/images/deployment_screenshot1.png)
  
 1. Click Register.
 1. Once it is created, Azure displays the Overview page for the app.
@@ -41,7 +42,9 @@ Register an Azure AD application in your tenant’s directory for the bot.
 
 ### Step 2: Deploy to your Azure subscription
 1. Click on the "Deploy to Azure" button below.
-    [![Deploy to Azure](https://camo.githubusercontent.com/8305b5cc13691600fbda2c857999c4153bee5e43/68747470733a2f2f617a7572656465706c6f792e6e65742f6465706c6f79627574746f6e2e706e67)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-askaway%2Fmaster%2FDeployment%2Fazuredeploy.json)
+
+    [![Deploy to Azure](https://camo.githubusercontent.com/8305b5cc13691600fbda2c857999c4153bee5e43/68747470733a2f2f617a7572656465706c6f792e6e65742f6465706c6f79627574746f6e2e706e67)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-askaway%2Fmaster%2Fdeployment%2Fazuredeploy.json)
+
 1. When prompted, log in to your Azure subscription.
 1. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters. Please ensure that you don't use underscore (_) or spaces in any of the field values otherwise the deployment may fail. 
 1. Select a subscription and resource group.
