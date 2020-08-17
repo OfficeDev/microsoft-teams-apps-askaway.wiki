@@ -11,14 +11,14 @@ To begin, you will need:
 ### Step 1: Register Azure Active Directory application
 Register an Azure AD application in your tenant’s directory for the bot.
 
-* Open the Azure Active Directory panel in the Azure portal. If you are not in the correct tenant, click Switch directory to switch to the correct tenant. (For instructions on creating a tenant, see Access the portal and create a tenant.)
-* Open the App Registrations panel.
-* In the App Registrations panel, click New Registration.
-* Fill in the required fields and create the App Registration.
-  * Name your application - if you are following the template for a default deployment, we recommend "Ask Away".
-  * Select the Supported account type as Accounts in any organizational directory.
-  * Leave the "Redirect URI" field blank for now.
-  * ![Deployment screenshot 1](images\deployment_screenshot1.png)
+1. Open the Azure Active Directory panel in the Azure portal. If you are not in the correct tenant, click Switch directory to switch to the correct tenant. (For instructions on creating a tenant, see Access the portal and create a tenant.)
+1. Open the App Registrations panel.
+1. In the App Registrations panel, click New Registration.
+1. Fill in the required fields and create the App Registration.
+   * Name your application - if you are following the template for a default deployment, we recommend "Ask Away".
+   * Select the Supported account type as Accounts in any organizational directory.
+   * Leave the "Redirect URI" field blank for now.
+   * ![Deployment screenshot 1](images\deployment_screenshot1.png)
  
 * Click Register.
 * Once it is created, Azure displays the Overview page for the app.
