@@ -7,17 +7,20 @@ The Ask Away app helps Q & A hosts easily gather questions for a Q & A event fro
 **Key features:**
 
 With the Ask Away app in Microsoft Teams, attendees can:
-* Submit questions.
-* Upvote questions shared by colleagues.
-* View a summary of top questions and general session updates on the main card.
-* View all questions and associated upvote counts, with personally asked and top questions organized in the leaderboard.
+
+- Submit questions.
+- Upvote questions shared by colleagues.
+- View a summary of top questions and general session updates on the main card.
+- View all questions and associated upvote counts, with personally asked and top questions organized in the leaderboard.
 
 Hosts can use the Ask Away app to:
-* Start, manage, and end Q & A events.
-* View a summary of top questions and general session updates on the main card.
-* View all questions and associated upvote counts, with personally asked and top questions organized in the leaderboard
+
+- Start, manage, and end Q & A events.
+- View a summary of top questions and general session updates on the main card.
+- View all questions and associated upvote counts, with personally asked and top questions organized in the leaderboard
 
 The app workflow is described below:
+
 1. The host initiates a new Q & A event in a Teams channel or chat along with a live Teams call.
 1. Attendees in the channel or chat submit questions during the duration of the event.
 1. Everyone can view the leaderboard which organizes all the questions asked along with associated upvote counts.
